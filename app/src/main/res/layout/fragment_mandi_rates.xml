@@ -23,6 +23,7 @@
             android:textSize="22sp"
             android:textStyle="bold"
             android:textColor="@color/white"
+            android:textDirection="ltr"
             android:lineSpacingExtra="4dp"/>
     </LinearLayout>
 

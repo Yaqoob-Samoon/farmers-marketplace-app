@@ -19,6 +19,7 @@
         android:paddingBottom="22dp"
         android:text="Offers\nپیشکشیں"
         android:textColor="@color/white"
+            android:textDirection="ltr"
         android:textSize="22sp"
         android:textStyle="bold"
         app:layout_constraintStart_toStartOf="parent"
