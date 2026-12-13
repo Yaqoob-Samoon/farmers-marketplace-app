@@ -65,14 +65,14 @@ public class MandiAdapter extends RecyclerView.Adapter<MandiAdapter.ViewHolder> 
         String trend = rate.getTrend();
         if ("UP".equalsIgnoreCase(trend)) {
             holder.imgTrend.setImageResource(android.R.drawable.arrow_up_float);
-            holder.imgTrend.setColorFilter(Color.parseColor("#4CAF50"));
+            holder.imgTrend.setColorFilter(Color.parseColor("#276749"));
             holder.tvTrend.setText("Rising");
-            holder.tvTrend.setTextColor(Color.parseColor("#4CAF50"));
+            holder.tvTrend.setTextColor(Color.parseColor("#276749"));
         } else if ("DOWN".equalsIgnoreCase(trend)) {
             holder.imgTrend.setImageResource(android.R.drawable.arrow_down_float);
-            holder.imgTrend.setColorFilter(Color.parseColor("#D32F2F"));
+            holder.imgTrend.setColorFilter(Color.parseColor("#B3261E"));
             holder.tvTrend.setText("Falling");
-            holder.tvTrend.setTextColor(Color.parseColor("#D32F2F"));
+            holder.tvTrend.setTextColor(Color.parseColor("#B3261E"));
         } else {
             holder.imgTrend.setImageResource(android.R.drawable.ic_menu_crop);
             holder.imgTrend.setColorFilter(Color.GRAY);

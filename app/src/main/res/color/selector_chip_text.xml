@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- Filter chip text: white on the green selected chip, dark otherwise -->
 <selector xmlns:android="http://schemas.android.com/apk/res/android">
-    <item android:color="@android:color/white" android:state_checked="true"/>
-
-    <item android:color="@android:color/black"/>
+    <item android:color="@color/white" android:state_checked="true"/>
+    <item android:color="@color/text_primary"/>
 </selector>

@@ -141,7 +141,7 @@ public class MarketplaceAdapter extends RecyclerView.Adapter<MarketplaceAdapter.
                 holder.btnContact.setText("Call / Buy Now");
                 holder.btnContact.setIconResource(R.drawable.ic_phone);
                 holder.btnContact.setEnabled(true);
-                holder.btnContact.setBackgroundTintList(ColorStateList.valueOf(Color.parseColor("#2E7D32")));
+                holder.btnContact.setBackgroundTintList(ColorStateList.valueOf(Color.parseColor("#276749")));
             }
         }
 

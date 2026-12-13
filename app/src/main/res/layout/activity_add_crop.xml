@@ -55,7 +55,7 @@
                         android:layout_height="wrap_content"
                         android:text="(فصل بیچیں)"
                         android:textSize="14sp"
-                        android:textColor="#558B2F"
+                        android:textColor="@color/primary"
                         android:layout_marginTop="-2dp"/>
                 </LinearLayout>
             </LinearLayout>
@@ -105,7 +105,7 @@
                     android:id="@+id/etOtherTitle"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:textColor="#000000"/>
+                    android:textColor="@color/text_primary"/>
             </com.google.android.material.textfield.TextInputLayout>
 
             <TextView
@@ -139,8 +139,8 @@
                         android:text="-"
                         android:textSize="24sp"
                         android:textStyle="bold"
-                        android:backgroundTint="#FFEBEE"
-                        android:textColor="#D32F2F"
+                        android:backgroundTint="@color/error_light"
+                        android:textColor="@color/error"
                         app:cornerRadius="12dp"
                         android:insetTop="0dp"
                         android:insetBottom="0dp"
@@ -170,7 +170,7 @@
                             android:layout_height="wrap_content"
                             android:text="Mond (من)"
                             android:textSize="14sp"
-                            android:textColor="#558B2F"/>
+                            android:textColor="@color/primary"/>
                     </LinearLayout>
 
                     <com.google.android.material.button.MaterialButton
@@ -180,7 +180,7 @@
                         android:text="+"
                         android:textSize="24sp"
                         android:textStyle="bold"
-                        android:backgroundTint="#E8F5E9"
+                        android:backgroundTint="@color/primary_light"
                         android:textColor="@color/farm_green_primary"
                         app:cornerRadius="12dp"
                         android:insetTop="0dp"
@@ -205,7 +205,7 @@
                 android:layout_height="wrap_content"
                 android:hint="Price in PKR"
                 app:helperText="قیمت لکھیں"
-                app:helperTextTextColor="#33691E"
+                app:helperTextTextColor="@color/primary_dark"
                 app:boxBackgroundColor="@color/white"
                 app:boxStrokeColor="@color/farm_green_primary"
                 app:startIconDrawable="@drawable/ic_offers"
@@ -217,7 +217,7 @@
                     android:inputType="number"
                     android:textSize="18sp"
                     android:textStyle="bold"
-                    android:textColor="#000000"/>
+                    android:textColor="@color/text_primary"/>
             </com.google.android.material.textfield.TextInputLayout>
 
             <TextView
@@ -236,7 +236,7 @@
                 android:layout_height="wrap_content"
                 android:hint="City Name (e.g. Lahore, Multan)"
                 app:helperText="شہر کا نام"
-                app:helperTextTextColor="#33691E"
+                app:helperTextTextColor="@color/primary_dark"
                 app:boxBackgroundColor="@color/white"
                 app:boxStrokeColor="@color/farm_green_primary"
                 app:startIconDrawable="@drawable/ic_location_on"
@@ -247,7 +247,7 @@
                     android:layout_height="wrap_content"
                     android:inputType="textCapWords"
                     android:textSize="18sp"
-                    android:textColor="#000000"/>
+                    android:textColor="@color/text_primary"/>
             </com.google.android.material.textfield.TextInputLayout>
 
             <TextView

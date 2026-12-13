@@ -250,23 +250,23 @@ public class OrdersFragment extends Fragment {
             String status = t.getStatus().toUpperCase();
             if (status.equals("COMPLETED")) {
                 holder.tvStatus.setText("✅ Done");
-                holder.tvStatus.setTextColor(Color.parseColor("#2E7D32"));
-                holder.tvStatus.setBackgroundColor(Color.parseColor("#E8F5E9"));
+                holder.tvStatus.setTextColor(Color.parseColor("#276749"));
+                holder.tvStatus.setBackgroundColor(Color.parseColor("#E6F0EA"));
             }
             else if (status.equals("DISPATCHED")) {
                 holder.tvStatus.setText("🚚 On Way");
-                holder.tvStatus.setTextColor(Color.parseColor("#1565C0"));
-                holder.tvStatus.setBackgroundColor(Color.parseColor("#E3F2FD"));
+                holder.tvStatus.setTextColor(Color.parseColor("#1B4332"));
+                holder.tvStatus.setBackgroundColor(Color.parseColor("#E3E9E0"));
             }
             else if (status.equals("CANCELLED")) {
                 holder.tvStatus.setText("❌ Cancelled");
                 holder.tvStatus.setTextColor(Color.RED);
-                holder.tvStatus.setBackgroundColor(Color.parseColor("#FFEBEE"));
+                holder.tvStatus.setBackgroundColor(Color.parseColor("#F9E5E3"));
             }
             else {
                 holder.tvStatus.setText("⏳ Waiting");
-                holder.tvStatus.setTextColor(Color.parseColor("#F57C00"));
-                holder.tvStatus.setBackgroundColor(Color.parseColor("#FFF3E0"));
+                holder.tvStatus.setTextColor(Color.parseColor("#8A6116"));
+                holder.tvStatus.setBackgroundColor(Color.parseColor("#FBF1DC"));
             }
 
             String role = session.getRole().toLowerCase();
@@ -284,7 +284,8 @@ public class OrdersFragment extends Fragment {
 
                 if (role.equals("buyer")) {
                     holder.btnAction.setText("⭐️ Rate");
-                    holder.btnAction.setBackgroundTintList(ColorStateList.valueOf(Color.parseColor("#FFC107")));
+                    holder.btnAction.setBackgroundTintList(ColorStateList.valueOf(Color.parseColor("#D9A441")));
+                    holder.btnAction.setTextColor(Color.parseColor("#26352A")); // dark text reads better on gold
 
                     holder.btnAction.setOnClickListener(v -> {
                         if (t.getSellerId() != null) {
@@ -295,7 +296,8 @@ public class OrdersFragment extends Fragment {
                     });
                 } else {
                     holder.btnAction.setText("📝 Update");
-                    holder.btnAction.setBackgroundTintList(ColorStateList.valueOf(Color.parseColor("#2E7D32")));
+                    holder.btnAction.setBackgroundTintList(ColorStateList.valueOf(Color.parseColor("#276749")));
+                    holder.btnAction.setTextColor(Color.WHITE);
                     holder.btnAction.setOnClickListener(v -> showStatusDialog(t.getId()));
                 }
             }

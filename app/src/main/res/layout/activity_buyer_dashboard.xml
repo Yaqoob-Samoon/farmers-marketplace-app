@@ -43,8 +43,8 @@
         app:elevation="16dp"
         app:menu="@menu/menu_buyer_bottom_nav"
         app:labelVisibilityMode="labeled"
-        app:itemIconTint="@color/farm_green_primary"
-        app:itemTextColor="@color/farm_green_primary"
+        app:itemIconTint="@color/bottom_nav_item"
+        app:itemTextColor="@color/bottom_nav_item"
         app:itemRippleColor="@color/farm_green_light"/>
 
 </androidx.coordinatorlayout.widget.CoordinatorLayout>

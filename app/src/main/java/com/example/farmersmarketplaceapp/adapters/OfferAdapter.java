@@ -80,14 +80,14 @@ public class OfferAdapter extends RecyclerView.Adapter<OfferAdapter.ViewHolder> 
 
         // 4. Status Colors
         if ("ACCEPTED".equals(currentStatus)) {
-            holder.tvStatus.setTextColor(Color.parseColor("#4CAF50")); // Green
-            holder.tvStatus.setBackgroundColor(Color.parseColor("#E8F5E9"));
+            holder.tvStatus.setTextColor(Color.parseColor("#276749")); // Green
+            holder.tvStatus.setBackgroundColor(Color.parseColor("#E6F0EA"));
         } else if ("REJECTED".equals(currentStatus)) {
-            holder.tvStatus.setTextColor(Color.parseColor("#D32F2F")); // Red
-            holder.tvStatus.setBackgroundColor(Color.parseColor("#FFEBEE"));
+            holder.tvStatus.setTextColor(Color.parseColor("#B3261E")); // Red
+            holder.tvStatus.setBackgroundColor(Color.parseColor("#F9E5E3"));
         } else {
-            holder.tvStatus.setTextColor(Color.parseColor("#FF9800")); // Orange
-            holder.tvStatus.setBackgroundColor(Color.parseColor("#FFF3E0"));
+            holder.tvStatus.setTextColor(Color.parseColor("#8A6116")); // Orange
+            holder.tvStatus.setBackgroundColor(Color.parseColor("#FBF1DC"));
         }
 
         // 5. Button Click Listeners (Only works if buttons are visible)
