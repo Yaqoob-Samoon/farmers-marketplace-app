@@ -94,7 +94,12 @@ public class CropDetailActivity extends AppCompatActivity {
         tvUnit.setText(listing.getUnit());
         tvLocation.setText(listing.getLocation());
         tvFarmer.setText(listing.getFarmerName());
-        tvQty.setText(listing.getQuantity() + " " + (listing.getUnit() != null ? listing.getUnit().replace("/", "") : ""));
+        // "100.00" -> "100", "12.50" -> "12.5"
+        String qty = listing.getQuantity() != null ? listing.getQuantity() : "0";
+        try {
+            qty = new java.math.BigDecimal(qty).stripTrailingZeros().toPlainString();
+        } catch (NumberFormatException ignored) { }
+        tvQty.setText(qty + " " + (listing.getUnit() != null ? listing.getUnit().replace("/", "").trim() : ""));
 
         tvDesc.setText(TextUtils.isEmpty(listing.getDescription()) ? "No description provided." : listing.getDescription());
         chipRating.setText(listing.getRatingText());
