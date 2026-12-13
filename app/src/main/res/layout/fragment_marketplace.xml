@@ -5,13 +5,13 @@
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@color/bg_screen">
+    android:background="@color/background">
 
     <View
         android:id="@+id/headerBg"
         android:layout_width="match_parent"
-        android:layout_height="160dp"
-        android:background="@color/bg_card"
+        android:layout_height="112dp"
+        android:background="@drawable/bg_header"
         app:layout_constraintTop_toTopOf="parent"/>
 
     <com.google.android.material.card.MaterialCardView
@@ -19,10 +19,11 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_marginHorizontal="16dp"
-        android:layout_marginTop="12dp"
+        android:layout_marginTop="16dp"
         app:cardCornerRadius="16dp"
         app:cardElevation="4dp"
-        app:cardBackgroundColor="@color/farm_green_primary"
+        app:strokeWidth="0dp"
+        app:cardBackgroundColor="@color/primary"
         app:layout_constraintTop_toTopOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintEnd_toEndOf="parent">
@@ -31,7 +32,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:orientation="horizontal"
-            android:padding="20dp"
+            android:padding="16dp"
             android:gravity="center_vertical">
 
             <LinearLayout
@@ -74,18 +75,17 @@
                     android:id="@+id/tvAdvisoryTitle"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="FARMING UPDATE"
-                    android:textColor="@color/farm_green_light"
+                    android:text="Farming update"
+                    android:textColor="@color/primary_light"
                     android:textStyle="bold"
-                    android:textSize="12sp"
-                    android:letterSpacing="0.05"/>
+                    android:textSize="13sp"/>
 
                 <TextView
                     android:id="@+id/tvAdvisoryBody"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="4dp"
-                    android:text="Loading conditions..."
+                    android:text="Checking today's weather…"
                     android:textColor="@color/white"
                     android:textSize="14sp"
                     android:maxLines="3"
@@ -101,9 +101,9 @@
         android:layout_height="wrap_content"
         android:layout_marginHorizontal="16dp"
         android:layout_marginTop="16dp"
-        app:cardCornerRadius="24dp"
-        app:cardElevation="2dp"
-        app:strokeColor="@color/stroke_color"
+        app:cardCornerRadius="14dp"
+        app:cardElevation="0dp"
+        app:strokeColor="@color/border"
         app:strokeWidth="1dp"
         app:cardBackgroundColor="@color/bg_card"
         app:layout_constraintTop_toBottomOf="@id/cardAdvisory"
@@ -113,15 +113,15 @@
         <EditText
             android:id="@+id/etSearch"
             android:layout_width="match_parent"
-            android:layout_height="50dp"
+            android:layout_height="52dp"
             android:background="@android:color/transparent"
             android:drawableStart="@drawable/ic_search"
             android:drawablePadding="12dp"
             android:drawableTint="@color/text_secondary"
-            android:hint="Search crops..."
+            android:hint="Search wheat, rice, mango…"
             android:paddingHorizontal="16dp"
             android:singleLine="true"
-            android:textSize="14sp"
+            android:textSize="15sp"
             android:textColor="@color/text_primary"
             android:textColorHint="@color/text_secondary" />
     </com.google.android.material.card.MaterialCardView>
@@ -151,8 +151,10 @@
                 android:layout_height="wrap_content"
                 android:checked="true"
                 android:text="All"
-                android:textColor="@color/text_primary"
-                app:chipBackgroundColor="@color/bg_card"/>
+                android:textColor="@color/selector_chip_text"
+                app:chipBackgroundColor="@color/chip_background"
+                app:chipStrokeColor="@color/border"
+                app:chipStrokeWidth="1dp"/>
 
             <com.google.android.material.chip.Chip
                 android:id="@+id/chipWheat"
@@ -160,8 +162,10 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="Wheat"
-                android:textColor="@color/text_primary"
-                app:chipBackgroundColor="@color/bg_card"/>
+                android:textColor="@color/selector_chip_text"
+                app:chipBackgroundColor="@color/chip_background"
+                app:chipStrokeColor="@color/border"
+                app:chipStrokeWidth="1dp"/>
 
             <com.google.android.material.chip.Chip
                 android:id="@+id/chipRice"
@@ -169,8 +173,10 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="Rice"
-                android:textColor="@color/text_primary"
-                app:chipBackgroundColor="@color/bg_card"/>
+                android:textColor="@color/selector_chip_text"
+                app:chipBackgroundColor="@color/chip_background"
+                app:chipStrokeColor="@color/border"
+                app:chipStrokeWidth="1dp"/>
 
             <com.google.android.material.chip.Chip
                 android:id="@+id/chipCotton"
@@ -178,8 +184,10 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="Cotton"
-                android:textColor="@color/text_primary"
-                app:chipBackgroundColor="@color/bg_card"/>
+                android:textColor="@color/selector_chip_text"
+                app:chipBackgroundColor="@color/chip_background"
+                app:chipStrokeColor="@color/border"
+                app:chipStrokeWidth="1dp"/>
 
             <com.google.android.material.chip.Chip
                 android:id="@+id/chipMango"
@@ -187,8 +195,10 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="Mango"
-                android:textColor="@color/text_primary"
-                app:chipBackgroundColor="@color/bg_card"/>
+                android:textColor="@color/selector_chip_text"
+                app:chipBackgroundColor="@color/chip_background"
+                app:chipStrokeColor="@color/border"
+                app:chipStrokeWidth="1dp"/>
         </com.google.android.material.chip.ChipGroup>
     </HorizontalScrollView>
 
@@ -205,8 +215,9 @@
             android:layout_width="match_parent"
             android:layout_height="match_parent"
             android:clipToPadding="false"
-            android:padding="8dp"
-            android:paddingBottom="90dp" />
+            android:paddingHorizontal="10dp"
+            android:paddingTop="4dp"
+            android:paddingBottom="96dp" />
     </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
 
     <LinearLayout
@@ -222,25 +233,34 @@
         app:layout_constraintTop_toBottomOf="@id/scrollChips">
 
         <ImageView
-            android:layout_width="60dp"
-            android:layout_height="60dp"
+            android:layout_width="56dp"
+            android:layout_height="56dp"
             android:src="@drawable/ic_search"
             app:tint="@color/text_secondary"/>
 
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="No Crops Found"
-            android:textSize="18sp"
+            android:text="No crops match your search"
+            android:textSize="17sp"
             android:textStyle="bold"
-            android:textColor="@color/text_secondary"
-            android:layout_marginTop="8dp"/>
+            android:textColor="@color/text_primary"
+            android:layout_marginTop="12dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="Try another crop name or tap All"
+            android:textSize="14sp"
+            android:textColor="@color/text_secondary"/>
     </LinearLayout>
 
     <ProgressBar
         android:id="@+id/progressBar"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
+        android:indeterminateTint="@color/primary"
         android:visibility="gone"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"

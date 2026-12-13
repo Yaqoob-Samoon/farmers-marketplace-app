@@ -19,7 +19,7 @@
             android:layout_width="match_parent"
             android:layout_height="?attr/actionBarSize"
             android:background="@color/white"
-            app:title="Farmer's Marketplace (کسان بازار)"
+            app:title="Farmer's Marketplace · کسان بازار"
             app:titleTextColor="@color/farm_green_primary"
             app:titleCentered="false"
             app:menu="@menu/top_app_bar"
@@ -43,8 +43,8 @@
         app:elevation="16dp"
         app:menu="@menu/bottom_nav_menu"
         app:labelVisibilityMode="labeled"
-        app:itemIconTint="@color/farm_green_primary"
-        app:itemTextColor="@color/farm_green_primary"
+        app:itemIconTint="@color/bottom_nav_item"
+        app:itemTextColor="@color/bottom_nav_item"
         app:layout_constraintBottom_toBottomOf="parent"/>
 
 </androidx.constraintlayout.widget.ConstraintLayout>

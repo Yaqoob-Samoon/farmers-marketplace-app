@@ -4,26 +4,26 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
-    android:background="@color/bg_screen">
+    android:background="@color/background">
 
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:orientation="horizontal"
-        android:paddingVertical="20dp"
-        android:paddingHorizontal="24dp"
-        android:background="@color/bg_card"
-        android:elevation="4dp"
-        android:outlineProvider="bounds">
+        android:paddingTop="24dp"
+        android:paddingBottom="22dp"
+        android:paddingHorizontal="20dp"
+        android:background="@drawable/bg_header">
 
         <TextView
             android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:layout_weight="1"
-            android:text="Daily Mandi Rates\n(روزانہ منڈی کے نرخ)"
+            android:text="Mandi rates today\nروزانہ منڈی کے نرخ"
             android:textSize="22sp"
             android:textStyle="bold"
-            android:textColor="@color/seed_green_dark"
+            android:textColor="@color/white"
+            android:textDirection="ltr"
             android:lineSpacingExtra="4dp"/>
     </LinearLayout>
 
@@ -46,38 +46,46 @@
                 android:id="@+id/chipAll"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="All (سب)"
+                android:text="All · سب"
                 android:checked="true"
                 style="@style/Widget.MaterialComponents.Chip.Choice"
-                android:textColor="@color/text_primary"
-                app:chipBackgroundColor="@color/bg_card"/>
+                android:textColor="@color/selector_chip_text"
+                app:chipBackgroundColor="@color/chip_background"
+                app:chipStrokeColor="@color/border"
+                app:chipStrokeWidth="1dp"/>
 
             <com.google.android.material.chip.Chip
                 android:id="@+id/chipVeg"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="Vegetables (سبزیاں)"
+                android:text="Vegetables · سبزیاں"
                 style="@style/Widget.MaterialComponents.Chip.Choice"
-                android:textColor="@color/text_primary"
-                app:chipBackgroundColor="@color/bg_card"/>
+                android:textColor="@color/selector_chip_text"
+                app:chipBackgroundColor="@color/chip_background"
+                app:chipStrokeColor="@color/border"
+                app:chipStrokeWidth="1dp"/>
 
             <com.google.android.material.chip.Chip
                 android:id="@+id/chipFruit"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="Fruits (پھل)"
+                android:text="Fruits · پھل"
                 style="@style/Widget.MaterialComponents.Chip.Choice"
-                android:textColor="@color/text_primary"
-                app:chipBackgroundColor="@color/bg_card"/>
+                android:textColor="@color/selector_chip_text"
+                app:chipBackgroundColor="@color/chip_background"
+                app:chipStrokeColor="@color/border"
+                app:chipStrokeWidth="1dp"/>
 
             <com.google.android.material.chip.Chip
                 android:id="@+id/chipGrain"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="Grains (اجناس)"
+                android:text="Grains · اجناس"
                 style="@style/Widget.MaterialComponents.Chip.Choice"
-                android:textColor="@color/text_primary"
-                app:chipBackgroundColor="@color/bg_card"/>
+                android:textColor="@color/selector_chip_text"
+                app:chipBackgroundColor="@color/chip_background"
+                app:chipStrokeColor="@color/border"
+                app:chipStrokeWidth="1dp"/>
         </com.google.android.material.chip.ChipGroup>
     </HorizontalScrollView>
 
@@ -85,8 +93,8 @@
         android:id="@+id/recyclerMandi"
         android:layout_width="match_parent"
         android:layout_height="match_parent"
-        android:paddingHorizontal="16dp"
-        android:paddingBottom="16dp"
+        android:paddingHorizontal="4dp"
+        android:paddingBottom="96dp"
         android:clipToPadding="false"/>
 
 </LinearLayout>

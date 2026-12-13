@@ -1,38 +1,78 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!--
+  Kisan Bazaar colour palette ("Modern Agricultural Green").
+  Every screen takes its colours from this file. Don't hard-code hex values
+  in layouts or Java: add a colour here and reference it with @color/name.
+-->
 <resources>
+    <!-- Core palette -->
+    <color name="primary">#276749</color>          <!-- buttons, selected tabs, key actions -->
+    <color name="primary_dark">#1B4332</color>     <!-- status bar, prices, headings on cream -->
+    <color name="primary_light">#E6F0EA</color>    <!-- soft green chips and selected rows -->
+    <color name="harvest_gold">#D9A441</color>     <!-- highlights, used sparingly -->
+    <color name="harvest_gold_text">#8A6116</color><!-- gold that is dark enough for text -->
+    <color name="harvest_gold_light">#FBF1DC</color>
+    <color name="background">#F5F7F0</color>       <!-- screen background (cream) -->
+    <color name="surface">#FFFFFF</color>          <!-- cards, sheets, dialogs -->
+    <color name="text_primary">#26352A</color>
+    <color name="text_secondary">#66756B</color>
+    <color name="accent">#C56A43</color>           <!-- badges and icons only, not small text -->
+    <color name="border">#E3E9E0</color>
+    <color name="input_border">#B9C5BC</color>     <!-- text field outline, visible on white -->
+    <color name="error">#B3261E</color>
+    <color name="error_light">#F9E5E3</color>
+
     <color name="white">#FFFFFF</color>
     <color name="black">#000000</color>
     <color name="transparent">#00000000</color>
 
-    <color name="farm_green_primary">#74981e</color>    <color name="farm_green_light">#ccd4a4</color>      <color name="farm_accent_yellow">#9dac17</color>    <color name="farm_price_tag">#5d7534</color>        <color name="bg_screen">#cfcabb</color>             <color name="bg_card">#FFFFFF</color>               <color name="text_primary">#5d7534</color>          <color name="text_secondary">#97a25c</color>        <color name="off_white">#FAFAFA</color>
-    <color name="stroke_color">#97a25c</color>          <color name="seed_green">#74981e</color>            <color name="seed_green_dark">#5d7534</color>       <color name="harvest_gold">#9dac17</color>          <color name="earth_surface">#cfcabb</color>         <color name="status_pending_bg">#FFF8E1</color>
-    <color name="status_pending_text">#F57F17</color>
-    <color name="status_accepted_bg">#ccd4a4</color>    <color name="status_accepted_text">#5d7534</color>  <color name="status_rejected_bg">#FFEBEE</color>
-    <color name="status_rejected_text">#C62828</color>
+    <!-- Order and offer status pills -->
+    <color name="status_pending_bg">#FBF1DC</color>
+    <color name="status_pending_text">#8A6116</color>
+    <color name="status_accepted_bg">#E6F0EA</color>
+    <color name="status_accepted_text">#276749</color>
+    <color name="status_shipped_bg">#E3E9E0</color>
+    <color name="status_shipped_text">#1B4332</color>
+    <color name="status_rejected_bg">#F9E5E3</color>
+    <color name="status_rejected_text">#B3261E</color>
 
-    <color name="md_theme_light_primary">#74981e</color>
+    <!--
+      Older names that the layouts already use. They now point at the new
+      palette, so every existing screen picks up the new colours.
+    -->
+    <color name="farm_green_primary">#276749</color>
+    <color name="farm_green_light">#E6F0EA</color>
+    <color name="farm_accent_yellow">#8A6116</color>
+    <color name="farm_price_tag">#1B4332</color>
+    <color name="bg_screen">#F5F7F0</color>
+    <color name="bg_card">#FFFFFF</color>
+    <color name="off_white">#F5F7F0</color>
+    <color name="stroke_color">#E3E9E0</color>
+    <color name="seed_green">#276749</color>
+    <color name="seed_green_dark">#1B4332</color>
+    <color name="earth_surface">#F5F7F0</color>
+
+    <!-- Material 3 theme roles -->
+    <color name="md_theme_light_primary">#276749</color>
     <color name="md_theme_light_onPrimary">#FFFFFF</color>
-    <color name="md_theme_light_primaryContainer">#ccd4a4</color>
-    <color name="md_theme_light_onPrimaryContainer">#5d7534</color>
-
-    <color name="md_theme_light_secondary">#9dac17</color>
-    <color name="md_theme_light_onSecondary">#FFFFFF</color>
-    <color name="md_theme_light_secondaryContainer">#cfcabb</color>
-    <color name="md_theme_light_onSecondaryContainer">#5d7534</color>
-
-    <color name="md_theme_light_tertiary">#5d7534</color>
+    <color name="md_theme_light_primaryContainer">#E6F0EA</color>
+    <color name="md_theme_light_onPrimaryContainer">#1B4332</color>
+    <color name="md_theme_light_secondary">#D9A441</color>
+    <color name="md_theme_light_onSecondary">#26352A</color>
+    <color name="md_theme_light_secondaryContainer">#FBF1DC</color>
+    <color name="md_theme_light_onSecondaryContainer">#5C3F0A</color>
+    <color name="md_theme_light_tertiary">#C56A43</color>
     <color name="md_theme_light_onTertiary">#FFFFFF</color>
-    <color name="md_theme_light_tertiaryContainer">#ccd4a4</color>
-    <color name="md_theme_light_onTertiaryContainer">#1B5E20</color>
-
-    <color name="md_theme_light_background">#cfcabb</color>
-    <color name="md_theme_light_onBackground">#5d7534</color>
+    <color name="md_theme_light_tertiaryContainer">#F6E4DA</color>
+    <color name="md_theme_light_onTertiaryContainer">#5E2A14</color>
+    <color name="md_theme_light_background">#F5F7F0</color>
+    <color name="md_theme_light_onBackground">#26352A</color>
     <color name="md_theme_light_surface">#FFFFFF</color>
-    <color name="md_theme_light_onSurface">#5d7534</color>
-    <color name="md_theme_light_surfaceVariant">#ccd4a4</color>
-    <color name="md_theme_light_onSurfaceVariant">#5d7534</color>
-    <color name="md_theme_light_outline">#97a25c</color>
-    <color name="md_theme_light_error">#BA1A1A</color>
+    <color name="md_theme_light_onSurface">#26352A</color>
+    <color name="md_theme_light_surfaceVariant">#EEF2EA</color>
+    <color name="md_theme_light_onSurfaceVariant">#66756B</color>
+    <color name="md_theme_light_outline">#B9C5BC</color>
+    <color name="md_theme_light_outlineVariant">#E3E9E0</color>
+    <color name="md_theme_light_error">#B3261E</color>
     <color name="md_theme_light_onError">#FFFFFF</color>
-
 </resources>

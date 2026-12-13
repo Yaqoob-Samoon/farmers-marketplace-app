@@ -4,74 +4,77 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@color/bg_screen">
+    android:background="@color/background">
 
     <TextView
         android:id="@+id/tvHeader"
-        android:layout_width="wrap_content"
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_marginTop="24dp"
-        android:layout_marginStart="24dp"
-        android:text="Notifications\n(اطلاعات)"
-        android:textSize="28sp"
-        android:textStyle="bold"
-        android:textColor="@color/seed_green_dark"
+        android:background="@drawable/bg_header"
         android:lineSpacingExtra="4dp"
+        android:paddingHorizontal="20dp"
+        android:paddingTop="24dp"
+        android:paddingBottom="22dp"
+        android:text="Notifications\nاطلاعات"
+        android:textColor="@color/white"
+            android:textDirection="ltr"
+        android:textSize="22sp"
+        android:textStyle="bold"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent"/>
+        app:layout_constraintTop_toTopOf="parent" />
 
     <androidx.recyclerview.widget.RecyclerView
         android:id="@+id/recyclerNotifications"
         android:layout_width="match_parent"
         android:layout_height="0dp"
-        android:layout_marginTop="16dp"
-        android:paddingHorizontal="16dp"
-        android:paddingBottom="16dp"
         android:clipToPadding="false"
-        app:layout_constraintTop_toBottomOf="@id/tvHeader"
-        app:layout_constraintBottom_toBottomOf="parent"/>
+        android:paddingHorizontal="4dp"
+        android:paddingTop="12dp"
+        android:paddingBottom="96dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvHeader" />
 
     <LinearLayout
         android:id="@+id/layoutEmpty"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:orientation="vertical"
         android:gravity="center"
+        android:orientation="vertical"
+        android:paddingHorizontal="32dp"
         android:visibility="gone"
-        app:layout_constraintTop_toTopOf="parent"
         app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent">
+        app:layout_constraintTop_toBottomOf="@id/tvHeader">
 
         <ImageView
-            android:layout_width="100dp"
-            android:layout_height="100dp"
+            android:layout_width="72dp"
+            android:layout_height="72dp"
+            android:background="@drawable/bg_circle_light_green"
+            android:backgroundTint="@color/primary_light"
+            android:padding="18dp"
             android:src="@drawable/ic_notifications"
-            app:tint="@color/text_secondary"
-            android:background="@android:drawable/dialog_holo_light_frame"
-            android:backgroundTint="@color/bg_card"
-            android:padding="24dp"
-            android:elevation="4dp"/>
+            app:tint="@color/primary" />
 
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="No new notifications\n(کوئی نئی اطلاع نہیں)"
-            android:textAlignment="center"
-            android:textSize="20sp"
-            android:textStyle="bold"
-            android:textColor="@color/seed_green_dark"
-            android:layout_marginTop="24dp"/>
+            android:layout_marginTop="16dp"
+            android:gravity="center"
+            android:text="You're all caught up"
+            android:textColor="@color/text_primary"
+            android:textSize="18sp"
+            android:textStyle="bold" />
 
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="We will let you know when important\nupdates arrive."
-            android:textAlignment="center"
-            android:textSize="14sp"
+            android:layout_marginTop="6dp"
+            android:gravity="center"
+            android:text="Offers, orders and sales will show up here.\nکوئی نئی اطلاع نہیں"
+            android:lineSpacingExtra="4dp"
             android:textColor="@color/text_secondary"
-            android:layout_marginTop="8dp"
-            android:alpha="0.9"/>
+            android:textSize="14sp" />
     </LinearLayout>
 
 </androidx.constraintlayout.widget.ConstraintLayout>

@@ -4,11 +4,10 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
-    android:layout_marginHorizontal="16dp"
-    android:layout_marginVertical="8dp"
-    app:cardCornerRadius="12dp"
-    app:cardElevation="4dp"
-    app:cardBackgroundColor="@color/bg_card">
+    android:layout_marginHorizontal="12dp"
+    android:layout_marginVertical="6dp"
+    app:cardCornerRadius="16dp"
+    app:cardElevation="0dp">
 
     <androidx.constraintlayout.widget.ConstraintLayout
         android:layout_width="match_parent"
@@ -21,7 +20,7 @@
             android:layout_height="wrap_content"
             android:text="Wheat Crop"
             android:textStyle="bold"
-            android:textSize="18sp"
+            android:textSize="17sp"
             android:textColor="@color/text_primary"
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintTop_toTopOf="parent"/>
@@ -35,7 +34,8 @@
             android:textStyle="bold"
             android:paddingHorizontal="10dp"
             android:paddingVertical="4dp"
-            android:background="@color/status_pending_bg"
+            android:background="@drawable/bg_pill"
+            android:backgroundTint="@color/status_pending_bg"
             android:textColor="@color/status_pending_text"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintTop_toTopOf="parent"/>
@@ -55,11 +55,11 @@
             android:id="@+id/tvOfferAmount"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="PKR 4500"
+            android:text="Rs 4,500"
             android:layout_marginTop="8dp"
-            android:textColor="@color/farm_green_primary"
+            android:textColor="@color/primary_dark"
             android:textStyle="bold"
-            android:textSize="16sp"
+            android:textSize="18sp"
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintTop_toBottomOf="@id/tvBuyerName"/>
 
@@ -74,20 +74,20 @@
 
             <com.google.android.material.button.MaterialButton
                 android:id="@+id/btnReject"
-                style="@style/Widget.MaterialComponents.Button.TextButton"
+                style="@style/Widget.Material3.Button.TextButton"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
+                android:minHeight="48dp"
                 android:text="Reject"
-                android:textColor="@color/status_rejected_text"/>
+                android:textStyle="bold"
+                android:textColor="@color/error"/>
 
             <com.google.android.material.button.MaterialButton
                 android:id="@+id/btnAccept"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="Accept"
-                android:textColor="@color/white"
-                app:cornerRadius="16dp"
-                android:backgroundTint="@color/farm_green_primary"/>
+                android:layout_marginStart="8dp"
+                android:text="Accept"/>
         </LinearLayout>
 
     </androidx.constraintlayout.widget.ConstraintLayout>

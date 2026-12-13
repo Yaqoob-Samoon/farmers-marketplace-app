@@ -94,13 +94,18 @@ public class CropDetailActivity extends AppCompatActivity {
         tvUnit.setText(listing.getUnit());
         tvLocation.setText(listing.getLocation());
         tvFarmer.setText(listing.getFarmerName());
-        tvQty.setText(listing.getQuantity() + " " + (listing.getUnit() != null ? listing.getUnit().replace("/", "") : ""));
+        // "100.00" -> "100", "12.50" -> "12.5"
+        String qty = listing.getQuantity() != null ? listing.getQuantity() : "0";
+        try {
+            qty = new java.math.BigDecimal(qty).stripTrailingZeros().toPlainString();
+        } catch (NumberFormatException ignored) { }
+        tvQty.setText(qty + " " + (listing.getUnit() != null ? listing.getUnit().replace("/", "").trim() : ""));
 
         tvDesc.setText(TextUtils.isEmpty(listing.getDescription()) ? "No description provided." : listing.getDescription());
         chipRating.setText(listing.getRatingText());
         imgVerified.setVisibility(listing.isVerified() ? View.VISIBLE : View.GONE);
 
-        Glide.with(this).load(listing.getThumbnailUrl()).placeholder(R.color.black).centerCrop().into(imgCrop);
+        Glide.with(this).load(listing.getThumbnailUrl()).placeholder(R.color.primary_light).centerCrop().into(imgCrop);
 
         String myId = sessionManager.getUserId();
 
@@ -124,8 +129,8 @@ public class CropDetailActivity extends AppCompatActivity {
             btnOffer.setVisibility(View.GONE);
             btnBuyNow.setVisibility(View.GONE);
 
-            tvTitle.setText(listing.getTitle() + " (SOLD OUT)");
-            tvTitle.setTextColor(android.graphics.Color.RED);
+            tvTitle.setText(listing.getTitle() + " · Sold out");
+            tvTitle.setTextColor(android.graphics.Color.parseColor("#B3261E"));
         }
         else {
             // Available for Buyer

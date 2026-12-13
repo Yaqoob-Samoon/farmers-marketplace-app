@@ -123,6 +123,13 @@ public class FarmerDashboardActivity extends AppCompatActivity {
             if (selectedFragment != null) {
                 loadFragment(selectedFragment);
             }
+
+            // "Sell a crop" only on Market and My Farm, so it doesn't cover Log out and other buttons
+            if (id == R.id.nav_home || id == R.id.nav_dashboard) {
+                fabAddCrop.show();
+            } else {
+                fabAddCrop.hide();
+            }
             return true;
         });
 

@@ -4,7 +4,7 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@color/bg_screen"
+    android:background="@color/background"
     android:fitsSystemWindows="true">
 
     <com.google.android.material.appbar.AppBarLayout
@@ -17,12 +17,12 @@
             android:id="@+id/toolbar"
             android:layout_width="match_parent"
             android:layout_height="?attr/actionBarSize"
-            android:background="@drawable/bg_appbar_rounded"
-            android:elevation="8dp"
-            app:title="Marketplace (مارکیٹ)"
-            app:titleCentered="true"
+            android:background="@color/primary_dark"
+            android:elevation="0dp"
+            app:title="Kisan Bazaar · کسان بازار"
+            app:titleCentered="false"
             app:titleTextColor="@color/white"
-            app:titleTextAppearance="@style/TextAppearance.AppCompat.Medium"
+            app:titleTextAppearance="@style/TextAppearance.Material3.TitleLarge"
             app:theme="@style/ThemeOverlay.MaterialComponents.Dark.ActionBar"
             app:menu="@menu/top_app_bar" />
     </com.google.android.material.appbar.AppBarLayout>
@@ -39,12 +39,12 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_gravity="bottom"
-        android:background="@color/bg_card"
-        app:elevation="16dp"
+        android:background="@color/surface"
+        app:elevation="8dp"
         app:menu="@menu/menu_buyer_bottom_nav"
         app:labelVisibilityMode="labeled"
-        app:itemIconTint="@color/farm_green_primary"
-        app:itemTextColor="@color/farm_green_primary"
-        app:itemRippleColor="@color/farm_green_light"/>
+        app:itemIconTint="@color/bottom_nav_item"
+        app:itemTextColor="@color/bottom_nav_item"
+        app:itemRippleColor="@color/primary_light"/>
 
 </androidx.coordinatorlayout.widget.CoordinatorLayout>

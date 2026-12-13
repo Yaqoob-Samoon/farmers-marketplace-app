@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">FarmersMarketplaceApp</string>
+    <string name="app_name">Kisan Bazaar</string>
     <string-array name="units_array">
         <item>Mond</item>
         <item>Kg</item>

@@ -185,7 +185,7 @@ public class AddCropActivity extends AppCompatActivity {
             return;
         }
         if (etPrice.getText().toString().isEmpty()) {
-            Toast.makeText(this, "Please enter price 💰", Toast.LENGTH_SHORT).show();
+            Toast.makeText(this, "Please enter the price per mond", Toast.LENGTH_SHORT).show();
             return;
         }
         if (etCity.getText().toString().isEmpty()) {
@@ -313,7 +313,7 @@ public class AddCropActivity extends AppCompatActivity {
 
             TextView tvName = new TextView(parent.getContext());
             tvName.setTextAlignment(View.TEXT_ALIGNMENT_CENTER);
-            tvName.setTextColor(Color.BLACK);
+            tvName.setTextColor(Color.parseColor("#26352A"));
             tvName.setTextSize(12);
 
             layout.addView(card);
@@ -344,8 +344,8 @@ public class AddCropActivity extends AppCompatActivity {
             holder.tvIcon.setText(icon);
 
             if (selectedPos == position) {
-                holder.card.setCardBackgroundColor(Color.parseColor("#C8E6C9"));
-                holder.card.setStrokeColor(Color.parseColor("#2E7D32"));
+                holder.card.setCardBackgroundColor(Color.parseColor("#E6F0EA"));
+                holder.card.setStrokeColor(Color.parseColor("#276749"));
                 holder.card.setStrokeWidth(4);
             } else {
                 holder.card.setCardBackgroundColor(Color.WHITE);

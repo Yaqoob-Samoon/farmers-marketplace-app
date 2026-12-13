@@ -1,5 +1,6 @@
 package com.example.farmersmarketplaceapp.adapters;
 
+import android.content.res.ColorStateList;
 import android.graphics.Color;
 import android.view.LayoutInflater;
 import android.view.View;
@@ -30,28 +31,15 @@ public class MandiAdapter extends RecyclerView.Adapter<MandiAdapter.ViewHolder> 
         holder.tvCrop.setText(rate.getCropName());
         holder.tvCity.setText(rate.getCity());
 
-        // ✅ FIXED LOGIC: Handle Double Prices (e.g. "19500 - 19500")
+        // Price: "Rs 19,500", or "Rs 19,000 – 19,500" when min and max differ
         String priceRange = rate.getPriceRange();
-
-        // Check if the price contains a range separator "-"
         if (priceRange != null && priceRange.contains("-")) {
             String[] parts = priceRange.split("-");
-            if (parts.length == 2) {
-                String min = parts[0].trim();
-                String max = parts[1].trim();
-
-                // If Min Price equals Max Price, show it only once
-                if (min.equals(max)) {
-                    holder.tvPrice.setText("Rs " + min);
-                } else {
-                    holder.tvPrice.setText("Rs " + priceRange);
-                }
-            } else {
-                holder.tvPrice.setText("Rs " + priceRange);
-            }
+            String min = withCommas(parts[0].trim());
+            String max = parts.length > 1 ? withCommas(parts[1].trim()) : min;
+            holder.tvPrice.setText(min.equals(max) ? "Rs " + min : "Rs " + min + " – " + max);
         } else {
-            // Fallback for normal prices
-            holder.tvPrice.setText("Rs " + priceRange);
+            holder.tvPrice.setText("Rs " + withCommas(priceRange));
         }
 
         // ✅ Load Image dynamically using Glide (KEPT SAME)
@@ -65,19 +53,33 @@ public class MandiAdapter extends RecyclerView.Adapter<MandiAdapter.ViewHolder> 
         String trend = rate.getTrend();
         if ("UP".equalsIgnoreCase(trend)) {
             holder.imgTrend.setImageResource(android.R.drawable.arrow_up_float);
-            holder.imgTrend.setColorFilter(Color.parseColor("#4CAF50"));
+            holder.imgTrend.setColorFilter(Color.parseColor("#276749"));
             holder.tvTrend.setText("Rising");
-            holder.tvTrend.setTextColor(Color.parseColor("#4CAF50"));
+            holder.tvTrend.setTextColor(Color.parseColor("#276749"));
+            holder.layoutTrend.setBackgroundTintList(ColorStateList.valueOf(Color.parseColor("#E6F0EA")));
         } else if ("DOWN".equalsIgnoreCase(trend)) {
             holder.imgTrend.setImageResource(android.R.drawable.arrow_down_float);
-            holder.imgTrend.setColorFilter(Color.parseColor("#D32F2F"));
+            holder.imgTrend.setColorFilter(Color.parseColor("#B3261E"));
             holder.tvTrend.setText("Falling");
-            holder.tvTrend.setTextColor(Color.parseColor("#D32F2F"));
+            holder.tvTrend.setTextColor(Color.parseColor("#B3261E"));
+            holder.layoutTrend.setBackgroundTintList(ColorStateList.valueOf(Color.parseColor("#F9E5E3")));
         } else {
             holder.imgTrend.setImageResource(android.R.drawable.ic_menu_crop);
-            holder.imgTrend.setColorFilter(Color.GRAY);
-            holder.tvTrend.setText("Stable");
-            holder.tvTrend.setTextColor(Color.GRAY);
+            holder.imgTrend.setColorFilter(Color.parseColor("#66756B"));
+            holder.tvTrend.setText("Steady");
+            holder.tvTrend.setTextColor(Color.parseColor("#66756B"));
+            holder.layoutTrend.setBackgroundTintList(ColorStateList.valueOf(Color.parseColor("#E3E9E0")));
+        }
+    }
+
+    // "19500" -> "19,500"; leaves anything that isn't a number unchanged
+    private String withCommas(String number) {
+        if (number == null) return "";
+        try {
+            double value = Double.parseDouble(number.replace(",", ""));
+            return String.format(java.util.Locale.US, "%,d", Math.round(value));
+        } catch (NumberFormatException e) {
+            return number;
         }
     }
 
@@ -86,6 +88,7 @@ public class MandiAdapter extends RecyclerView.Adapter<MandiAdapter.ViewHolder> 
     class ViewHolder extends RecyclerView.ViewHolder {
         TextView tvCrop, tvCity, tvPrice, tvTrend;
         ImageView imgTrend, imgCropIcon; // ✅ Added imgCropIcon
+        View layoutTrend; // the pill behind the trend, coloured to match
 
         public ViewHolder(View itemView) {
             super(itemView);
@@ -97,6 +100,7 @@ public class MandiAdapter extends RecyclerView.Adapter<MandiAdapter.ViewHolder> 
 
             // ✅ BIND the new ImageView (from your XML)
             imgCropIcon = itemView.findViewById(R.id.imgCropIcon);
+            layoutTrend = itemView.findViewById(R.id.layoutTrend);
         }
     }
 }

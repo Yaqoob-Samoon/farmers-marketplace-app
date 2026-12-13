@@ -148,14 +148,14 @@ public class MarketplaceFragment extends Fragment {
 
                     String level = w.getAlertLevel();
                     if ("danger".equals(level)) {
-                        cardAdvisory.setCardBackgroundColor(Color.parseColor("#D32F2F"));
-                        tvAdvisoryTitle.setText("⚠️ CRITICAL ALERT");
+                        cardAdvisory.setCardBackgroundColor(Color.parseColor("#B3261E"));
+                        tvAdvisoryTitle.setText("Weather alert");
                     } else if ("warning".equals(level)) {
-                        cardAdvisory.setCardBackgroundColor(Color.parseColor("#F57C00"));
-                        tvAdvisoryTitle.setText("⚠️ CAUTION");
+                        cardAdvisory.setCardBackgroundColor(Color.parseColor("#8A6116"));
+                        tvAdvisoryTitle.setText("Take care today");
                     } else {
-                        cardAdvisory.setCardBackgroundColor(Color.parseColor("#43A047"));
-                        tvAdvisoryTitle.setText("✅ FARMING UPDATE");
+                        cardAdvisory.setCardBackgroundColor(Color.parseColor("#276749"));
+                        tvAdvisoryTitle.setText("Farming update");
                     }
                 }
             }
