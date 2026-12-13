@@ -1,6 +1,7 @@
 package com.example.farmersmarketplaceapp.adapters;
 
 import android.content.Context;
+import android.content.res.ColorStateList;
 import android.graphics.Color;
 import android.view.LayoutInflater;
 import android.view.View;
@@ -81,13 +82,13 @@ public class OfferAdapter extends RecyclerView.Adapter<OfferAdapter.ViewHolder> 
         // 4. Status Colors
         if ("ACCEPTED".equals(currentStatus)) {
             holder.tvStatus.setTextColor(Color.parseColor("#276749")); // Green
-            holder.tvStatus.setBackgroundColor(Color.parseColor("#E6F0EA"));
+            holder.tvStatus.setBackgroundTintList(ColorStateList.valueOf(Color.parseColor("#E6F0EA")));
         } else if ("REJECTED".equals(currentStatus)) {
             holder.tvStatus.setTextColor(Color.parseColor("#B3261E")); // Red
-            holder.tvStatus.setBackgroundColor(Color.parseColor("#F9E5E3"));
+            holder.tvStatus.setBackgroundTintList(ColorStateList.valueOf(Color.parseColor("#F9E5E3")));
         } else {
             holder.tvStatus.setTextColor(Color.parseColor("#8A6116")); // Orange
-            holder.tvStatus.setBackgroundColor(Color.parseColor("#FBF1DC"));
+            holder.tvStatus.setBackgroundTintList(ColorStateList.valueOf(Color.parseColor("#FBF1DC")));
         }
 
         // 5. Button Click Listeners (Only works if buttons are visible)

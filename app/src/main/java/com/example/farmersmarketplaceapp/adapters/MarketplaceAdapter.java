@@ -78,7 +78,7 @@ public class MarketplaceAdapter extends RecyclerView.Adapter<MarketplaceAdapter.
         holder.tvTitle.setText(listing.getTitle());
 
         // Price
-        holder.tvPrice.setText("💰 " + listing.getPriceDisplay());
+        holder.tvPrice.setText(listing.getPriceDisplay() + " " + listing.getUnit());
 
         // Location
         holder.tvLocation.setText(listing.getCity());
@@ -87,7 +87,7 @@ public class MarketplaceAdapter extends RecyclerView.Adapter<MarketplaceAdapter.
         String seller = listing.getFarmerName() != null ? listing.getFarmerName() : "Unknown";
         holder.tvFarmer.setText(seller);
 
-        holder.tvRating.setText("⭐️ 4.5");
+        holder.tvRating.setText(listing.getRatingShort()); // real average rating from the API
 
         // 🔊 AUDIO FEATURE
         holder.tvTitle.setOnClickListener(v -> {
@@ -133,13 +133,13 @@ public class MarketplaceAdapter extends RecyclerView.Adapter<MarketplaceAdapter.
         // 🛑 STATUS LOGIC (Sold vs Available)
         if (!isOwner) {
             if (listing.getStatus() != null && listing.getStatus().equalsIgnoreCase("SOLD")) {
-                holder.btnContact.setText("❌ Sold Out");
+                holder.btnContact.setText("Sold out");
                 holder.btnContact.setIcon(null);
                 holder.btnContact.setEnabled(false);
-                holder.btnContact.setBackgroundTintList(ColorStateList.valueOf(Color.GRAY));
+                holder.btnContact.setBackgroundTintList(ColorStateList.valueOf(Color.parseColor("#B9C5BC")));
             } else {
-                holder.btnContact.setText("Call / Buy Now");
-                holder.btnContact.setIconResource(R.drawable.ic_phone);
+                holder.btnContact.setText("View crop"); // opens the detail page
+                holder.btnContact.setIcon(null);
                 holder.btnContact.setEnabled(true);
                 holder.btnContact.setBackgroundTintList(ColorStateList.valueOf(Color.parseColor("#276749")));
             }

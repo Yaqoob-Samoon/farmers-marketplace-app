@@ -100,7 +100,7 @@ public class CropDetailActivity extends AppCompatActivity {
         chipRating.setText(listing.getRatingText());
         imgVerified.setVisibility(listing.isVerified() ? View.VISIBLE : View.GONE);
 
-        Glide.with(this).load(listing.getThumbnailUrl()).placeholder(R.color.black).centerCrop().into(imgCrop);
+        Glide.with(this).load(listing.getThumbnailUrl()).placeholder(R.color.primary_light).centerCrop().into(imgCrop);
 
         String myId = sessionManager.getUserId();
 
@@ -124,8 +124,8 @@ public class CropDetailActivity extends AppCompatActivity {
             btnOffer.setVisibility(View.GONE);
             btnBuyNow.setVisibility(View.GONE);
 
-            tvTitle.setText(listing.getTitle() + " (SOLD OUT)");
-            tvTitle.setTextColor(android.graphics.Color.RED);
+            tvTitle.setText(listing.getTitle() + " · Sold out");
+            tvTitle.setTextColor(android.graphics.Color.parseColor("#B3261E"));
         }
         else {
             // Available for Buyer

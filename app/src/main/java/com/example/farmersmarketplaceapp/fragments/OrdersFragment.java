@@ -54,6 +54,11 @@ public class OrdersFragment extends Fragment {
         layoutEmpty = view.findViewById(R.id.layoutEmptyOffers);
         recyclerView.setLayoutManager(new LinearLayoutManager(getContext()));
 
+        // This screen reuses the offers layout, so give it its own title and empty message
+        ((TextView) view.findViewById(R.id.tvHeader)).setText("My orders\nمیرے آرڈرز");
+        ((TextView) view.findViewById(R.id.tvEmptyTitle)).setText("No orders yet");
+        ((TextView) view.findViewById(R.id.tvEmptyBody)).setText("Orders you place or receive will show up here.");
+
         session = new SessionManager(getContext());
 
         return view;
@@ -251,22 +256,22 @@ public class OrdersFragment extends Fragment {
             if (status.equals("COMPLETED")) {
                 holder.tvStatus.setText("✅ Done");
                 holder.tvStatus.setTextColor(Color.parseColor("#276749"));
-                holder.tvStatus.setBackgroundColor(Color.parseColor("#E6F0EA"));
+                holder.tvStatus.setBackgroundTintList(ColorStateList.valueOf(Color.parseColor("#E6F0EA")));
             }
             else if (status.equals("DISPATCHED")) {
                 holder.tvStatus.setText("🚚 On Way");
                 holder.tvStatus.setTextColor(Color.parseColor("#1B4332"));
-                holder.tvStatus.setBackgroundColor(Color.parseColor("#E3E9E0"));
+                holder.tvStatus.setBackgroundTintList(ColorStateList.valueOf(Color.parseColor("#E3E9E0")));
             }
             else if (status.equals("CANCELLED")) {
                 holder.tvStatus.setText("❌ Cancelled");
                 holder.tvStatus.setTextColor(Color.RED);
-                holder.tvStatus.setBackgroundColor(Color.parseColor("#F9E5E3"));
+                holder.tvStatus.setBackgroundTintList(ColorStateList.valueOf(Color.parseColor("#F9E5E3")));
             }
             else {
                 holder.tvStatus.setText("⏳ Waiting");
                 holder.tvStatus.setTextColor(Color.parseColor("#8A6116"));
-                holder.tvStatus.setBackgroundColor(Color.parseColor("#FBF1DC"));
+                holder.tvStatus.setBackgroundTintList(ColorStateList.valueOf(Color.parseColor("#FBF1DC")));
             }
 
             String role = session.getRole().toLowerCase();

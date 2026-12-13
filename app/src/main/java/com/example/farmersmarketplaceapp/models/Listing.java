@@ -133,18 +133,23 @@ public class Listing implements Serializable {
         return price;
     }
 
+    // Price for display, e.g. "Rs 5,000" (comma every thousand, no ".00")
     public String getPriceDisplay() {
-        if (price == null || price.isEmpty()) return "PKR 0";
-        // Simple formatting to remove decimals if .00
+        if (price == null || price.isEmpty()) return "Rs 0";
         try {
             double p = Double.parseDouble(price);
             if (p == (long) p) {
-                return "PKR " + (long) p;
+                return String.format(java.util.Locale.US, "Rs %,d", (long) p);
             }
+            return String.format(java.util.Locale.US, "Rs %,.2f", p);
         } catch (Exception e) {
-            // ignore
+            return "Rs " + price;
         }
-        return "PKR " + price;
+    }
+
+    // Short rating for cards: "4.6", or "New" if nobody has rated yet
+    public String getRatingShort() {
+        return avgRating > 0 ? String.format(java.util.Locale.US, "%.1f", avgRating) : "New";
     }
 
     // Returns rating: "4.5 ★" or "New"

@@ -185,7 +185,7 @@ public class AddCropActivity extends AppCompatActivity {
             return;
         }
         if (etPrice.getText().toString().isEmpty()) {
-            Toast.makeText(this, "Please enter price 💰", Toast.LENGTH_SHORT).show();
+            Toast.makeText(this, "Please enter the price per mond", Toast.LENGTH_SHORT).show();
             return;
         }
         if (etCity.getText().toString().isEmpty()) {
@@ -313,7 +313,7 @@ public class AddCropActivity extends AppCompatActivity {
 
             TextView tvName = new TextView(parent.getContext());
             tvName.setTextAlignment(View.TEXT_ALIGNMENT_CENTER);
-            tvName.setTextColor(Color.BLACK);
+            tvName.setTextColor(Color.parseColor("#26352A"));
             tvName.setTextSize(12);
 
             layout.addView(card);

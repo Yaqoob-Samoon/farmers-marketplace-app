@@ -1,10 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- My Farm: the farmer's own crops, with a search box -->
 <androidx.coordinatorlayout.widget.CoordinatorLayout
     xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@color/bg_screen">
+    android:background="@color/background">
 
     <com.google.android.material.appbar.AppBarLayout
         android:layout_width="match_parent"
@@ -15,50 +16,56 @@
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:orientation="vertical"
-            android:paddingHorizontal="24dp"
-            android:paddingTop="24dp">
+            android:orientation="vertical">
 
-            <TextView
-                android:layout_width="wrap_content"
+            <LinearLayout
+                android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:text="My Business\n(میرا کاروبار)"
-                android:textSize="28sp"
-                android:textStyle="bold"
-                android:textColor="@color/seed_green_dark"
-                android:lineSpacingExtra="4dp"/>
+                android:background="@drawable/bg_header"
+                android:orientation="vertical"
+                android:paddingHorizontal="20dp"
+                android:paddingTop="20dp"
+                android:paddingBottom="44dp">
 
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="Manage your active crop listings\n(اپنی فصلوں کا انتظام کریں)"
-                android:textSize="14sp"
-                android:textColor="@color/text_secondary"
-                android:layout_marginTop="8dp"
-                android:layout_marginBottom="20dp"/>
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="My farm · میرا کاروبار"
+                    android:textColor="@color/white"
+                    android:textSize="22sp"
+                    android:textStyle="bold" />
 
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:text="Crops you're selling. Tap Sell a crop to add one."
+                    android:textColor="@color/primary_light"
+                    android:textSize="14sp" />
+            </LinearLayout>
+
+            <!-- search box overlaps the green header -->
             <com.google.android.material.card.MaterialCardView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:layout_marginBottom="12dp"
-                app:cardCornerRadius="25dp"
-                app:cardElevation="4dp"
-                app:cardBackgroundColor="@color/bg_card"
-                app:strokeWidth="1dp"
-                app:strokeColor="@color/stroke_color">
+                android:layout_marginHorizontal="16dp"
+                android:layout_marginTop="-26dp"
+                android:layout_marginBottom="8dp"
+                app:cardCornerRadius="14dp"
+                app:cardElevation="2dp">
 
                 <LinearLayout
                     android:layout_width="match_parent"
-                    android:layout_height="50dp"
+                    android:layout_height="52dp"
                     android:gravity="center_vertical"
                     android:orientation="horizontal"
                     android:paddingHorizontal="16dp">
 
                     <ImageView
-                        android:layout_width="24dp"
-                        android:layout_height="24dp"
+                        android:layout_width="22dp"
+                        android:layout_height="22dp"
                         android:src="@drawable/ic_search"
-                        app:tint="@color/farm_green_primary" />
+                        app:tint="@color/text_secondary" />
 
                     <EditText
                         android:id="@+id/etSearchCrops"
@@ -66,12 +73,12 @@
                         android:layout_height="match_parent"
                         android:layout_marginStart="12dp"
                         android:background="@android:color/transparent"
-                        android:hint="Search crops... (تلاش کریں)"
-                        android:textSize="15sp"
+                        android:hint="Search your crops · تلاش کریں"
+                        android:inputType="text"
+                        android:maxLines="1"
                         android:textColor="@color/text_primary"
                         android:textColorHint="@color/text_secondary"
-                        android:inputType="text"
-                        android:maxLines="1" />
+                        android:textSize="15sp" />
                 </LinearLayout>
             </com.google.android.material.card.MaterialCardView>
         </LinearLayout>
@@ -91,45 +98,46 @@
                 android:id="@+id/recyclerMyCrops"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:paddingHorizontal="12dp"
-                android:paddingBottom="80dp"
-                android:clipToPadding="false"/>
+                android:clipToPadding="false"
+                android:paddingHorizontal="10dp"
+                android:paddingBottom="150dp" />
 
             <LinearLayout
                 android:id="@+id/layoutEmptyMyCrops"
                 android:layout_width="match_parent"
-                android:layout_height="300dp"
+                android:layout_height="320dp"
                 android:gravity="center"
                 android:orientation="vertical"
+                android:paddingHorizontal="32dp"
                 android:visibility="gone">
 
                 <ImageView
-                    android:layout_width="100dp"
-                    android:layout_height="100dp"
+                    android:layout_width="72dp"
+                    android:layout_height="72dp"
+                    android:background="@drawable/bg_circle_light_green"
+                    android:backgroundTint="@color/primary_light"
+                    android:padding="18dp"
                     android:src="@drawable/ic_dashboard"
-                    app:tint="@color/text_secondary"
-                    android:background="@android:drawable/dialog_holo_light_frame"
-                    android:backgroundTint="@color/bg_card"
-                    android:padding="24dp"
-                    android:elevation="4dp"/>
+                    app:tint="@color/primary" />
 
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="No Active Sales\n(کوئی فعال فروخت نہیں)"
-                    android:textAlignment="center"
-                    android:textSize="20sp"
-                    android:textStyle="bold"
-                    android:textColor="@color/seed_green_dark"
-                    android:layout_marginTop="24dp"/>
+                    android:layout_marginTop="16dp"
+                    android:text="List your first crop"
+                    android:textColor="@color/text_primary"
+                    android:textSize="18sp"
+                    android:textStyle="bold" />
 
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="Click + to list your crops for sale"
-                    android:textSize="14sp"
+                    android:layout_marginTop="6dp"
+                    android:gravity="center"
+                    android:lineSpacingExtra="4dp"
+                    android:text="Tap Sell a crop below so buyers can find it.\nاپنی فصل فروخت کے لیے شامل کریں"
                     android:textColor="@color/text_secondary"
-                    android:layout_marginTop="8dp"/>
+                    android:textSize="14sp" />
             </LinearLayout>
         </LinearLayout>
     </androidx.core.widget.NestedScrollView>

@@ -7,7 +7,7 @@
     android:layout_margin="16dp"
     app:cardCornerRadius="24dp"
     app:cardElevation="8dp"
-    app:cardBackgroundColor="@color/bg_card">
+    app:cardBackgroundColor="@color/surface">
 
     <LinearLayout
         android:layout_width="match_parent"
@@ -42,7 +42,7 @@
                     android:id="@+id/tvBuySummary"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:text="Order Summary\n(آرڈر کا خلاصہ)"
+                    android:text="Order summary\nآرڈر کا خلاصہ"
                     android:textSize="20sp"
                     android:textStyle="bold"
                     android:textColor="@color/seed_green_dark"/>
@@ -58,7 +58,7 @@
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="How will you pay? (ادائیگی کا طریقہ)"
+            android:text="How will you pay? · ادائیگی کا طریقہ"
             android:textSize="16sp"
             android:textStyle="bold"
             android:textColor="@color/seed_green_dark"
@@ -73,7 +73,7 @@
                 android:id="@+id/rbCod"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:text="Cash on Pickup (کیش آن پک اپ)"
+                android:text="Cash on pickup · کیش آن پک اپ"
                 android:textSize="15sp"
                 android:textColor="@color/text_primary"
                 android:paddingStart="8dp"
@@ -84,7 +84,7 @@
             <TextView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:text="Recommended for safety (تجویز کردہ)"
+                android:text="Safest option · تجویز کردہ"
                 android:textSize="12sp"
                 android:textColor="@color/farm_green_primary"
                 android:paddingStart="40dp"
@@ -94,7 +94,7 @@
                 android:id="@+id/rbBank"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:text="Bank Transfer / EasyPaisa"
+                android:text="Bank transfer / EasyPaisa"
                 android:textSize="15sp"
                 android:textColor="@color/text_primary"
                 android:paddingStart="8dp"
@@ -103,7 +103,7 @@
             <TextView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:text="(بینک ٹرانسفر / ایزی پیسہ)"
+                android:text="بینک ٹرانسفر / ایزی پیسہ"
                 android:textSize="12sp"
                 android:textColor="@color/text_secondary"
                 android:paddingStart="40dp"
@@ -115,7 +115,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="24dp"
-            android:text="Confirm Order (آرڈر کی تصدیق کریں)"
+            android:text="Confirm order · آرڈر کی تصدیق کریں"
             android:textSize="16sp"
             android:textStyle="bold"
             app:backgroundTint="@color/farm_green_primary"
