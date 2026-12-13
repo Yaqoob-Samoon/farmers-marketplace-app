@@ -125,7 +125,7 @@
                 android:gravity="center"
                 android:background="@drawable/selector_chip_background"
                 android:button="@null"
-                android:textColor="@color/white"
+                android:textColor="@color/selector_chip_text"
                 android:checked="true"
                 android:elevation="4dp"
                 android:lines="2"/>
@@ -141,7 +141,7 @@
                 android:gravity="center"
                 android:background="@drawable/selector_chip_background"
                 android:button="@null"
-                android:textColor="@color/farm_green_primary"
+                android:textColor="@color/selector_chip_text"
                 android:elevation="4dp"
                 android:lines="2"/>
         </RadioGroup>
