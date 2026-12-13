@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="transparent">#00000000</color>
+
+    <color name="farm_green_primary">#74981e</color>    <color name="farm_green_light">#ccd4a4</color>      <color name="farm_accent_yellow">#9dac17</color>    <color name="farm_price_tag">#5d7534</color>        <color name="bg_screen">#cfcabb</color>             <color name="bg_card">#FFFFFF</color>               <color name="text_primary">#5d7534</color>          <color name="text_secondary">#97a25c</color>        <color name="off_white">#FAFAFA</color>
+    <color name="stroke_color">#97a25c</color>          <color name="seed_green">#74981e</color>            <color name="seed_green_dark">#5d7534</color>       <color name="harvest_gold">#9dac17</color>          <color name="earth_surface">#cfcabb</color>         <color name="status_pending_bg">#FFF8E1</color>
+    <color name="status_pending_text">#F57F17</color>
+    <color name="status_accepted_bg">#ccd4a4</color>    <color name="status_accepted_text">#5d7534</color>  <color name="status_rejected_bg">#FFEBEE</color>
+    <color name="status_rejected_text">#C62828</color>
+
+    <color name="md_theme_light_primary">#74981e</color>
+    <color name="md_theme_light_onPrimary">#FFFFFF</color>
+    <color name="md_theme_light_primaryContainer">#ccd4a4</color>
+    <color name="md_theme_light_onPrimaryContainer">#5d7534</color>
+
+    <color name="md_theme_light_secondary">#9dac17</color>
+    <color name="md_theme_light_onSecondary">#FFFFFF</color>
+    <color name="md_theme_light_secondaryContainer">#cfcabb</color>
+    <color name="md_theme_light_onSecondaryContainer">#5d7534</color>
+
+    <color name="md_theme_light_tertiary">#5d7534</color>
+    <color name="md_theme_light_onTertiary">#FFFFFF</color>
+    <color name="md_theme_light_tertiaryContainer">#ccd4a4</color>
+    <color name="md_theme_light_onTertiaryContainer">#1B5E20</color>
+
+    <color name="md_theme_light_background">#cfcabb</color>
+    <color name="md_theme_light_onBackground">#5d7534</color>
+    <color name="md_theme_light_surface">#FFFFFF</color>
+    <color name="md_theme_light_onSurface">#5d7534</color>
+    <color name="md_theme_light_surfaceVariant">#ccd4a4</color>
+    <color name="md_theme_light_onSurfaceVariant">#5d7534</color>
+    <color name="md_theme_light_outline">#97a25c</color>
+    <color name="md_theme_light_error">#BA1A1A</color>
+    <color name="md_theme_light_onError">#FFFFFF</color>
+
+</resources>

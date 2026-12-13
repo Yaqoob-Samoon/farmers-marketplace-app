@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">FarmersMarketplaceApp</string>
+    <string-array name="units_array">
+        <item>Mond</item>
+        <item>Kg</item>
+        <item>Ton</item>
+        <item>Crate</item>
+        <item>Box</item>
+    </string-array>
+</resources>

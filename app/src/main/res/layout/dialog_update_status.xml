@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="16dp"
+    app:cardCornerRadius="24dp"
+    app:cardElevation="8dp"
+    app:cardBackgroundColor="@color/bg_card">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="8dp">
+
+            <ImageView
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:src="@android:drawable/ic_menu_edit"
+                app:tint="@color/seed_green_dark"
+                android:background="@drawable/bg_circle_light_green"
+                android:backgroundTint="@color/farm_green_light"
+                android:padding="6dp"
+                android:contentDescription="Edit Icon"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginStart="16dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Update Order\n(آرڈر اپ ڈیٹ کریں)"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/seed_green_dark"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Select new status (نئی حیثیت منتخب کریں)"
+                    android:textSize="13sp"
+                    android:textColor="@color/text_secondary"
+                    android:layout_marginTop="2dp"/>
+            </LinearLayout>
+        </LinearLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="@color/stroke_color"
+            android:layout_marginTop="12dp"
+            android:layout_marginBottom="16dp"/>
+
+        <RadioGroup
+            android:id="@+id/rgStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <com.google.android.material.radiobutton.MaterialRadioButton
+                android:id="@+id/rbDispatched"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Dispatched (روانہ کر دیا)"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="@color/seed_green_dark"
+                android:paddingStart="12dp"
+                android:layout_marginBottom="2dp"
+                android:buttonTint="@color/farm_green_primary"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Shipment is on the way (سامان روانہ ہے)"
+                android:textSize="13sp"
+                android:textColor="@color/text_secondary"
+                android:paddingStart="44dp"
+                android:layout_marginBottom="16dp"/>
+
+            <com.google.android.material.radiobutton.MaterialRadioButton
+                android:id="@+id/rbCompleted"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Completed (مکمل ہو گیا)"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="@color/seed_green_dark"
+                android:paddingStart="12dp"
+                android:layout_marginBottom="2dp"
+                android:buttonTint="@color/farm_green_primary"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Payment received (رقم وصول ہو گئی)"
+                android:textSize="13sp"
+                android:textColor="@color/text_secondary"
+                android:paddingStart="44dp"
+                android:layout_marginBottom="16dp"/>
+
+            <com.google.android.material.radiobutton.MaterialRadioButton
+                android:id="@+id/rbCancelled"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Cancelled (منسوخ کر دیا)"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="@color/status_rejected_text"
+                android:paddingStart="12dp"
+                android:layout_marginBottom="2dp"
+                android:buttonTint="@color/status_rejected_text"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Order rejected (آرڈر مسترد کر دیا گیا)"
+                android:textSize="13sp"
+                android:textColor="@color/status_rejected_text"
+                android:paddingStart="44dp"
+                android:layout_marginBottom="8dp"/>
+
+        </RadioGroup>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="24dp"
+            android:gravity="end">
+
+            <Button
+                android:id="@+id/btnCancelDialog"
+                style="@style/Widget.MaterialComponents.Button.TextButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Cancel (واپس)"
+                android:textColor="@color/text_secondary"
+                android:layout_marginEnd="8dp"/>
+
+            <Button
+                android:id="@+id/btnUpdateStatus"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Update (اپ ڈیٹ)"
+                android:backgroundTint="@color/farm_green_primary"
+                android:textColor="@color/white"
+                app:cornerRadius="20dp"
+                android:paddingHorizontal="24dp"
+                android:elevation="2dp"/>
+
+        </LinearLayout>
+
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

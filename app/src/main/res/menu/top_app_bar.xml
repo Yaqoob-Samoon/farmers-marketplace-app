@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/action_orders"
+        android:icon="@drawable/ic_receipt"
+        android:title="My Orders"
+        app:showAsAction="ifRoom" />
+
+    <item
+        android:id="@+id/action_notifications"
+        android:title="Alerts"
+        android:icon="@drawable/ic_notifications"
+        app:showAsAction="always"
+        app:actionLayout="@layout/layout_badge_icon" />
+
+</menu>
